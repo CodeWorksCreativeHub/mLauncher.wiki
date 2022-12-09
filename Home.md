@@ -57,5 +57,5 @@ If you are not familiar with pull requests, you can just open an issue and post 
 - Open an [issue](https://github.com/HeCodes2Much/Olauncher/issues/new) with the title: Translation in your-language
 - Share the three files in the body of the issue.
 
-#### The verification and addition of your translation will be done by the developer as soon as possible
+**The verification and addition of your translation will be done by the developer as soon as possible**
 
