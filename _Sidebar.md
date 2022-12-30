@@ -1,4 +1,5 @@
 * [Home](https://github.com/HeCodes2Much/mLauncher/wiki)
+* [Screens](https://github.com/HeCodes2Much/mLauncher/wiki/Screens)
 * [Translation](https://github.com/HeCodes2Much/mLauncher/wiki/Translation)
 
 Author: [Wayne Wesley](mailto:wayne6324@gmail.com)    
