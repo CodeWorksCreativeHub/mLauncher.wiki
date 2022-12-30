@@ -1,5 +1,5 @@
-[Home](https://github.com/HeCodes2Much/mLauncher/wiki)
-[Translation](https://github.com/HeCodes2Much/mLauncher/wiki/Translation)
+* [Home](https://github.com/HeCodes2Much/mLauncher/wiki)
+* [Translation](https://github.com/HeCodes2Much/mLauncher/wiki/Translation)
 
 Author: [Wayne Wesley](mailto:wayne6324@gmail.com)    
 License: [LICENSE](https://github.com/HeCodes2Much/OpenLauncher/blob/main/LICENSE)    
