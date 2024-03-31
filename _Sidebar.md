@@ -2,7 +2,6 @@
 * [Screens](https://github.com/HeCodes2Much/mLauncher/wiki/Screens)
 * [FAQ's](https://github.com/HeCodes2Much/mLauncher/wiki/FAQ's)
 * [Gestures](https://github.com/HeCodes2Much/mLauncher/wiki/Gestures)
-* [Pages](https://github.com/HeCodes2Much/mLauncher/wiki/Pages)
 * [Icons](https://github.com/HeCodes2Much/mLauncher/wiki/Icons)
 * [Translation](https://github.com/HeCodes2Much/mLauncher/wiki/Translation)
 
