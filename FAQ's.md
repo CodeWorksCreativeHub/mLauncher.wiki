@@ -1,11 +1,15 @@
-* **I want to contribute, how?**
+1. **What are Pages on the Home Screen?**
 
-Fork, make changes with comments, open PR with proper description.
+   Pages allow you to organize your apps across multiple screens instead of being confined to a single one.
 
-* **I want to donate, how?**
+2. **How can I contribute?**
 
-Go here - https://buymeacoffee.com/HeCodes2Much
+   You can contribute by forking the repository, making changes with clear comments, and opening a pull request with a detailed description of your modifications.
 
-* **The app got crashed, why?**
+3. **How can I donate?**
 
-How do I know that if you don't share the crash log! ALWAYS REMEMBER to share the crash log while reporting about it.
+   If you'd like to support the project, you can make a donation by visiting: [Buy Me a Coffee - HeCodes2Much](https://buymeacoffee.com/HeCodes2Much).
+
+4. **Why did the app crash?**
+
+   To diagnose and resolve the issue, please provide the crash log whenever reporting a crash. Remember, sharing the crash log is crucial for effective troubleshooting.
