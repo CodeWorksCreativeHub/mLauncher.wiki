@@ -1,5 +1,8 @@
-**Launcher Home**: This is the main screen which appears with the first launch. This screen contains time, date and a list of a few selected apps.
+- **Launcher Home:** 
+  The main screen displayed upon first launch. It features the current time, date, and a selection of frequently used apps.
 
-**App Drawer**: How would that be an android launcher which doesn't have an app drawer? Yeah, there's a dedicated app drawer screen from where you can browse, manage or launch your apps.
+- **App Drawer:** 
+  No Android launcher is complete without an app drawer! This dedicated screen allows you to browse, manage, and launch your installed apps.
 
-**Settings**: Contains configurations.
+- **Settings:** 
+  Accessible configurations for customizing various aspects of the launcher.
