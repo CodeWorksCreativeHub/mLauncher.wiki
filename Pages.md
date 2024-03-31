@@ -1,4 +1,4 @@
-When you are at the `Settings` screen, there is a place to set gestures which you can set to do different things
+When you are at the `Settings` screen, there is a place to set gestures which you can set to do different things.
 
 1. Open App
 2. Lock Screen
