@@ -1,17 +1,17 @@
-When you are at the `Launcher Home` screen, these gestures are available for you.
+When you're at the `Launcher Home` screen, you have access to various gestures:
 
-1. Swipe up : opens `View All Apps`. (default) but can be changed.
-2. Swipe down : opens `Notification Draw`. (default) but can be changed.
-3. Swipe left : opens `Camera`. (default) but can be changed.
-4. Swipe right : opens `Phone`. (default) but can be changed.
-5. Tap & hold inside blank areas : opens `Settings`.
-6. Double tap : puts device to `sleep`. (Optional) but can be changed.
-7. Long Press Swipe up : opens `View All Apps`. (default) but can be changed.
-8. Long Press Swipe down : opens `Notification Draw`. (default) but can be changed.
-9. Long Press Swipe left : `Disabled`. (default) but can be changed.
-10. Long Press Swipe right : `Disabled`. (default) but can be changed.
+1. **Swipe up:** Opens `View All Apps` (default), but can be customized.
+2. **Swipe down:** Opens `Notification Drawer` (default), but can be customized.
+3. **Swipe left:** Opens `Camera` (default), but can be customized.
+4. **Swipe right:** Opens `Phone` (default), but can be customized.
+5. **Tap & hold inside blank areas:** Opens `Settings`.
+6. **Double tap:** Puts the device to sleep (optional), but can be customized.
+7. **Long Press Swipe up:** Opens `View All Apps` (default), but can be customized.
+8. **Long Press Swipe down:** Opens `Notification Drawer` (default), but can be customized.
+9. **Long Press Swipe left:** Disabled (default), but can be customized.
+10. **Long Press Swipe right:** Disabled (default), but can be customized.
 
-When you are at the `Settings` screen, there is a place to set gestures which you can set to do different things.
+In the `Settings` screen, you can configure gestures to perform various actions:
 
 1. Open App
 2. Lock Screen
