@@ -4,6 +4,7 @@
 * [Gestures](https://github.com/HeCodes2Much/mLauncher/wiki/Gestures)
 * [Icons](https://github.com/HeCodes2Much/mLauncher/wiki/Icons)
 * [Translation](https://github.com/HeCodes2Much/mLauncher/wiki/Translation)
+* [Settings](https://github.com/HeCodes2Much/mLauncher/wiki/Settings)
 
 Author: [Wayne Wesley](mailto:wayne6324@gmail.com)    
 License: [LICENSE](https://github.com/HeCodes2Much/OpenLauncher/blob/main/LICENSE)    
