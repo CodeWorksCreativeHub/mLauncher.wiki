@@ -20,5 +20,8 @@ The list below is the settings as they appear in the settings menu as of version
 - **Background Opacity** - Adjusts transparency overlay, 255 for solid black background.
 - **Display All Apps Text** - Determines the visibility of the "All Apps" text within the app list.
 
+## Behavior
 
+- **Auto Show Keyboard** - Automatically show the keyboard when searing for apps.
+- **Display Recent Apps** - Display last 10 apps at the top of app list, Must enable 'Permit usage access' permission in android settings.
 
