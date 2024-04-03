@@ -24,4 +24,5 @@ The list below is the settings as they appear in the settings menu as of version
 
 - **Auto Show Keyboard** - Automatically show the keyboard when searing for apps.
 - **Display Recent Apps** - Display last 10 apps at the top of app list, Must enable 'Permit usage access' permission in android settings.
+- **Number Of Recent Apps** - The number of recent apps to display.
 
