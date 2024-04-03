@@ -2,7 +2,7 @@
 
 The list below is the settings as they appear in the settings menu as of version 1.4.4
 
-# App Settings
+## Base App Settings
 
 - **Hidden Apps**: Location for hidden apps.
 - **Set/Change Default Launcher**: Set mLauncher as the default launcher.
