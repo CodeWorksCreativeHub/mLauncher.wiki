@@ -1,6 +1,6 @@
 # App Settings
 
-The list below is the settings as they appear in the settings menu as of version 1.4.4
+The list below is the settings as they appear in the settings menu as of version 1.4.6
 
 ## Base App Settings
 
