@@ -1,6 +1,7 @@
 * [Home](https://github.com/HeCodes2Much/mLauncher/wiki)
 * [Screens](https://github.com/HeCodes2Much/mLauncher/wiki/Screens)
 * [Settings](https://github.com/HeCodes2Much/mLauncher/wiki/Settings)
+  * [Base App Settings](https://github.com/DroidWorksStudio/mLauncher/wiki/Settings#base-app-settings)
 * [FAQ's](https://github.com/HeCodes2Much/mLauncher/wiki/FAQ's)
 * [Gestures](https://github.com/HeCodes2Much/mLauncher/wiki/Gestures)
 * [Icons](https://github.com/HeCodes2Much/mLauncher/wiki/Icons)
