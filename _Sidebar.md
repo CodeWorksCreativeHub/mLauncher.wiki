@@ -5,6 +5,7 @@
   * [Appearance](https://github.com/DroidWorksStudio/mLauncher/wiki/Settings#appearance)
   * [Behavior](https://github.com/DroidWorksStudio/mLauncher/wiki/Settings#behavior)
   * [Home Screen](https://github.com/DroidWorksStudio/mLauncher/wiki/Settings#home-screen)
+  * [Alignment](https://github.com/DroidWorksStudio/mLauncher/wiki/Settings#alignment)
 * [FAQ's](https://github.com/HeCodes2Much/mLauncher/wiki/FAQ's)
 * [Gestures](https://github.com/HeCodes2Much/mLauncher/wiki/Gestures)
 * [Icons](https://github.com/HeCodes2Much/mLauncher/wiki/Icons)
