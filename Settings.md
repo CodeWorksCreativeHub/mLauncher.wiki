@@ -32,10 +32,14 @@ The list below is the settings as they appear in the settings menu as of version
 
 ## Home Screen
 
-- **Number Of Shortcuts**: The number of Home Screen apps to display.
-- **Number Of Pages**: Number of pages to display on the home page for apps.
-- **Enable Home Pager**: This will enable the dots at the bottom of pages if pages are enabled.
-- **Show Time**: Display the time on the home screen.
-- **Show Date**: Display the date on the home screen.
-- **Show Battery**: Display the battery on the home screen.
+- **Number Of Shortcuts**: Specifies the quantity of Home Screen applications to display.
+- **Number Of Pages**: Determines the number of pages to display on the home screen for applications.
+- **Enable Home Pager**: Activates the indicator dots at the bottom of pages if multiple pages are enabled.
+- **Show Time**: Enables the display of the current time on the home screen.
+- **Show Date**: Activates the display of the current date on the home screen.
+- **Show Battery**: Enables the display of the battery status on the home screen.
+- **Lock Apps**: Secures the applications on the home screen, preventing unauthorized alterations.
+- **Extend Clickable Area**: Expands the clickable area for applications to the full width of the screen, beyond just the app labels.
+- **Home Screen Align Bottom**: Positions the applications at the bottom of the screen for optimal alignment.
+
 
