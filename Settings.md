@@ -42,4 +42,8 @@ The list below is the settings as they appear in the settings menu as of version
 - **Extend Clickable Area**: Expands the clickable area for applications to the full width of the screen, beyond just the app labels.
 - **Home Screen Align Bottom**: Positions the applications at the bottom of the screen for optimal alignment.
 
+## Alignment
 
+- **Apps Home Screen** - Align the apps on the home screen to left, right or center
+- **Clock and Date** - Align the clock and date on the home screen to left, right or center
+- **Apps in App Drawer** - Align the apps on the app drawer to left, right or center
