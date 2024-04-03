@@ -24,9 +24,14 @@ The list below is the settings as they appear in the settings menu as of version
 
 - **Auto Show Keyboard**: Automatically displays the keyboard when searching for apps.
 - **Display Recent Apps**: Shows the last 10 used apps at the top of the app list. Requires enabling the 'Permit usage access' permission in Android settings.
-- **Number Of Recent Apps**: Sets the number of recent apps to display.
+- **Number Of Recent Apps**:  Sets how many recent apps are displayed for quick access.
 - **Auto Open Apps**: Automatically opens apps if they are the only app in view.
-- **Filter Strength**: Adjusts the complexity of the search filter.
+- **Filter Strength**: Adjusts the complexity of the search filter. For example, a higher number means it's less likely to match.
 - **App Search From Start**: Enables sequential search based on the order of letters as they appear, starting from the first letter.
 - **Use Icon Font**: Enables the use of icon fonts, allowing for a wide range of icons using the Nerd Font system.
+
+## Home Screen
+
+- **Number Of Shortcuts**: The number of Home Screen apps to display.
+- **Number Of Pages**: Number of pages to display on the home page for apps.
 
