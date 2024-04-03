@@ -34,4 +34,8 @@ The list below is the settings as they appear in the settings menu as of version
 
 - **Number Of Shortcuts**: The number of Home Screen apps to display.
 - **Number Of Pages**: Number of pages to display on the home page for apps.
+- **Enable Home Pager**: This will enable the dots at the bottom of pages if pages are enabled.
+- **Show Time**: Display the time on the home screen.
+- **Show Date**: Display the date on the home screen.
+- **Show Battery**: Display the battery on the home screen.
 
