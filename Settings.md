@@ -12,9 +12,10 @@ The list below is the settings as they appear in the settings menu as of version
 
 - **Show Status Bar**: Toggle to view or hide the status bar.
 - **Theme Mode**: Follow system settings or force light/dark mode.
+- **Color Mode**: This is a list of custom themes I have chosen to include.
 - **Interface Language**: Override system language for the launcher.
 - **Text Size**: Set size of text for home screen and app lists.
-- **Clock Text Size Multiplier**: Set clock text size bigger than other text.
+- **Clock Text Size**: Set size of text for clock.
 - **Padding Size**: Set padding of apps on home screen or app lists.
 - **Accent Color**: Toggle accent colors on/off.
 - **Background Opacity**: Adjusts transparency overlay, 255 for solid black background.
