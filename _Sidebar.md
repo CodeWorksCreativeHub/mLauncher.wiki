@@ -1,7 +1,7 @@
 * [Home](https://github.com/HeCodes2Much/mLauncher/wiki)
 * [Screens](https://github.com/HeCodes2Much/mLauncher/wiki/Screens)
 * [Settings](https://github.com/HeCodes2Much/mLauncher/wiki/Settings)
-  * [Base App Settings](https://github.com/DroidWorksStudio/mLauncher/wiki/Settings#base-app-settings)
+  * [Featues](https://github.com/DroidWorksStudio/mLauncher/wiki/Settings#features)
   * [Appearance](https://github.com/DroidWorksStudio/mLauncher/wiki/Settings#appearance)
   * [Behavior](https://github.com/DroidWorksStudio/mLauncher/wiki/Settings#behavior)
   * [Home Screen](https://github.com/DroidWorksStudio/mLauncher/wiki/Settings#home-screen)
