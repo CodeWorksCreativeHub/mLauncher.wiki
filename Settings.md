@@ -2,7 +2,7 @@
 
 The list below is the settings as they appear in the settings menu as of version 1.10.5.0
 
-Features:
+## Features:
 
 - **User Preferences**
 
@@ -45,7 +45,7 @@ Features:
 
   - **Show Weather (Toggle)**: Display current weather information on the home screen.
 
-Look & Feel:
+## Look & Feel:
 
 - **Text & Size Adjustments**
 
@@ -94,7 +94,7 @@ Look & Feel:
   - **Rainbow Shortcuts (Toggle)**: Enable colorful shortcut icons.
   - **Shortcuts**: Set color for shortcut labels.
 
-Gestures:
+## Gestures:
 
 - **Tap/Click Actions**
 
@@ -115,7 +115,7 @@ Gestures:
   - **Long Left**: Action triggered by a long left swipe.
   - **Long Right**: Action triggered by a long right swipe.
 
-Notes:
+## Notes:
 
 - **Display Options**
 
