@@ -8,7 +8,7 @@
 
 3. **How can I donate?**
 
-   If you'd like to support the project, you can make a donation by visiting: [Buy Me a Coffee - HeCodes2Much](https://buymeacoffee.com/HeCodes2Much).
+   If you'd like to support the project, you can make a donation by visiting: [Buy Me a Coffee - CreativeCodeCat](https://buymeacoffee.com/CreativeCodeCat).
 
 4. **Why did the app crash?**
 
